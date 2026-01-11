@@ -1,0 +1,9 @@
+
+{
+  "name": "NutriLens AI",
+  "description": "An intelligent calorie calculator and nutritional analyzer that uses Gemini AI to identify food from photos, extract ingredients, and provide health insights.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
